@@ -1,0 +1,2 @@
+Python: your Fast-API enterprise API. Auth, RBAC, rate limiting, prompt injection defence, audit logging and LLM fallback show the most depth.
+Database: the Veegent Flask site's database layer, especially the SQLite to MySQL migration with PyMySQL and Flask-Migrate. If you have something with a richer schema or harder queries, pick that instead.
